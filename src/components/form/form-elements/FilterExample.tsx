@@ -81,7 +81,7 @@ export default function FilterExample({ onDataFiltered }: FilterExampleProps) {
         };
 
         const res = await fetch(
-          `https://api3.karantinaindonesia.go.id/qdec/FindQDec`,
+          `https://api.karantinaindonesia.go.id/qdec/FindQDec`,
           {
             method: "POST",
             headers: {

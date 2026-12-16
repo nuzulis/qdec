@@ -8,7 +8,7 @@ if (!isset($_GET['id']) || empty($_GET['id'])) {
 }
 $id = base64_decode($_GET['id']);
 
-$api_url = "https://api3.karantinaindonesia.go.id/qdec/findQDec?id=" . urlencode($id);
+$api_url = "https://api.karantinaindonesia.go.id/qdec/findQDec?id=" . urlencode($id);
 
 $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL, $api_url);

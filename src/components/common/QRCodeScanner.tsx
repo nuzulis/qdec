@@ -88,7 +88,7 @@ export default function QRCodeScanner({ onClose, onScan }: QRCodeScannerProps) {
     setErrorMsg("");
     try {
       const res = await fetch(
-        `https://api3.karantinaindonesia.go.id/qdec/findQDec?id=${id}`,
+        `https://api.karantinaindonesia.go.id/qdec/findQDec?id=${id}`,
         {
           method: "GET",
           headers: {

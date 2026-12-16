@@ -81,7 +81,7 @@ export default function ScannedResult({
 
     try {
       const res = await fetch(
-        "https://api3.karantinaindonesia.go.id/qdec/sendQDec/petugas",
+        "https://api.karantinaindonesia.go.id/qdec/sendQDec/petugas",
         {
           method: "POST",
           headers: {

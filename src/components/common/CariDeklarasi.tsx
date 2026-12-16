@@ -13,7 +13,7 @@ export default function CariDeklarasi({ onSubmit }: CariDeklarasiProps) {
   const fetchManual = async () => {
     try {
       const res = await fetch(
-        `https://api3.karantinaindonesia.go.id/qdec/findQDec?id=${inputId}`,
+        `https://api.karantinaindonesia.go.id/qdec/findQDec?id=${inputId}`,
         {
           method: "GET",
           headers: {

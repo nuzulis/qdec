@@ -52,7 +52,7 @@ export default function MonthlySalesChart({
       };
 
       const res = await fetch(
-        "https://api3.karantinaindonesia.go.id/qdec/findQDec/dashboard",
+        "https://api.karantinaindonesia.go.id/qdec/findQDec/dashboard",
         {
           method: "POST",
           headers: {

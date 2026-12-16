@@ -42,7 +42,7 @@ const EcommerceMetrics = ({ selectedUPT }: EcommerceMetricsProps) => {
 
       try {
         const response = await fetch(
-          "https://api3.karantinaindonesia.go.id/qdec/findQDec/dashPetugas",
+          "https://api.karantinaindonesia.go.id/qdec/findQDec/dashPetugas",
           {
             method: "POST",
             headers: {
